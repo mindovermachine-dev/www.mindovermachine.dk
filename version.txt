@@ -1,0 +1,4 @@
+Build from mindovermachine-dev/mom-home
+Tag: 26.12.1
+Commit: b364e0cedeb67122179987aca4f5a194ba1bdb1e
+CNAME: www.mindovermachine.dk
